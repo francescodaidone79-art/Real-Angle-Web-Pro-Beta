@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Real Angle UT Pro · APK</title>
+<style>body{font-family:system-ui,sans-serif;background:#f0f2ee;color:#1d2a2e;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}div{text-align:center;padding:24px}a{display:inline-block;margin-top:14px;padding:12px 18px;border-radius:12px;background:#176b82;color:#fff;text-decoration:none;font-weight:700}</style></head>
+<body><div><p id="m">Cerco l’ultima versione…</p><a id="l" href="https://github.com/francescodaidone79-art/Real-Angle_Pro-Beta/releases/latest">Pagina delle versioni</a></div>
+<script>
+fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(h){var m=h.match(/Versione (\d+\.\d+\.\d+)b/);if(!m)throw 0;var v=m[1]+'b',u='https://github.com/francescodaidone79-art/Real-Angle_Pro-Beta/releases/download/v'+v+'/Real-Angle-UT-Pro_v'+v+'.apk';
+document.getElementById('m').textContent='Scarico Real Angle UT Pro v'+v+'…';var l=document.getElementById('l');l.href=u;l.textContent='Scarica v'+v;location.replace(u)}).catch(function(){document.getElementById('m').textContent='Versione non trovata: apri la pagina delle versioni.'});
+</script></body></html>
